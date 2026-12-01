@@ -5,18 +5,22 @@
 # lets you enter a temperature in degrees Celsius (as a decimal),
 #  and converts and displays the temperature in Fahrenheit.
 
-def Fahrenheit() :
+
+def Fahrenheit():
     # Get temperature in degree celsius from user
     temp_celsius = float(input("Enter the temperature in degree celsius : "))
 
     # convert the temperature from degree celsius to fahrenheit
-    temp_fahrenheit = ((9/5) * temp_celsius) + 32
+    temp_fahrenheit = ((9 / 5) * temp_celsius) + 32
 
     # Displays the temperature to the user
-    print (f"{temp_celsius}°C is equal to {temp_fahrenheit}°F")
+    print(f"{temp_celsius}°C is equal to {temp_fahrenheit}°F")
 
-def main() :
-    # call function fahrenheit () : 
+
+def main():
+    # call function fahrenheit () :
     Fahrenheit()
+
+
 if __name__ == "__main__":
     main()
