@@ -8,7 +8,7 @@
 
 def Fahrenheit():
     # Get temperature in degree celsius from user
-    temp_celsius = float(input("Enter the temperature in degree celsius : "))
+    temp_celsius = float(input("Enter the temperature(°C) : "))
 
     # convert the temperature from degree celsius to fahrenheit
     temp_fahrenheit = ((9 / 5) * temp_celsius) + 32
