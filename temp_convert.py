@@ -14,7 +14,7 @@ def Fahrenheit():
     temp_fahrenheit = ((9 / 5) * temp_celsius) + 32
 
     # Displays the temperature to the user
-    print(f"{temp_celsius}°C is equal to {temp_fahrenheit}°F")
+    print("{}°C is equal to {:,.1f}°F". format(temp_celsius , temp_fahrenheit))
 
 
 def main():
